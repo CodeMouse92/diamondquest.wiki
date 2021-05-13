@@ -2,6 +2,7 @@
 
 * **Accessibility-First**: Keyboard-only, interface, especially designed for users who rely on a head pointer. Gameplay only requires individual keypresses. It does not require the player to move quickly, react reflexively, or perform complex multi-key maneuvers.
 * **No-Anxiety Gameplay**: There is no "death" or "loss" condition in the game. DiamondQuest should provide calm, self-paced math practice.
+* **Retro-Inspired Graphics**
 
 # Gameplay
 
