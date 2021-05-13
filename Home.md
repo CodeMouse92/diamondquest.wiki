@@ -60,3 +60,7 @@ The power level selected determines the operator:
 4. Division
 5. Decimals
 6. Fractions
+
+## Menu/Mining Log
+
+The menu is actually a book (when a game is loaded) that can be navigated with arrow keys. The cover is the menu; the rest of the pages show Collections the player has discovered, with silhouettes for missing Treasures in that Collection.
